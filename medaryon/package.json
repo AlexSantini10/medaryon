@@ -32,7 +32,6 @@
     "moleculer": "^0.14.26",
     "moleculer-auto-openapi": "^1.1.6",
     "moleculer-db": "^0.8.20",
-    "moleculer-db-adapter-mongo": "^0.4.15",
     "moleculer-db-adapter-sequelize": "^0.2.19",
     "moleculer-web": "^0.10.4",
     "mysql2": "^3.14.1",
@@ -51,5 +50,8 @@
     "roots": [
       "../test"
     ]
+  },
+  "overrides": {
+    "@fastify/busboy": "^3.2.2"
   }
 }
